@@ -1770,3 +1770,11 @@ body{
   - full note: docs/CSS_NOTES.md#n162 */
 .super-navbar__logo{width:30px;height:30px;background:url("https://assets.super.so/b6c52e9b-3bfc-4f1a-b5ba-2836481c287c/uploads/favicon/bac9273c-9748-4b4a-87ed-8c56a225e85d.png") left center/contain no-repeat}
 .super-navbar__logo-text{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* (!) S30 - THE PHONE IS NOT A SMALL DESKTOP: ONE EXPLAINER, TWO GRAPHICS.
+  - full note: docs/CSS_NOTES.md#n166 */
+.notion-image:has(img[src*="grc-viii-live-draft-tall"]){display:none}
+@media (max-width:1023px){
+  .notion-image:has(img[src*="grc-viii-live-draft-wide"]){display:none}
+  .notion-image:has(img[src*="grc-viii-live-draft-tall"]){display:block;width:100%;max-width:420px;align-self:center}
+}

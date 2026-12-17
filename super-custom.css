@@ -203,9 +203,11 @@ body{
 .notion-column h1.notion-heading{
   /* the mockup's `.stat b` is a <b>, so it renders at the browser's bold 700
   - full note: docs/CSS_NOTES.md#n136 */
+  /* (!) S30 - A STAT FIGURE THAT SCALES WITH ITS BOX NEVER OUTGROWS A WRAP.
+  - full note: docs/CSS_NOTES.md#n167 */
   font-weight:700 !important;
   letter-spacing:normal !important;
-  font-size:clamp(30px,4vw,44px) !important;
+  font-size:clamp(27px,3.5vw,40px) !important;
   color:var(--grc-gold) !important;
   font-variant-numeric:tabular-nums;
   line-height:1 !important;
